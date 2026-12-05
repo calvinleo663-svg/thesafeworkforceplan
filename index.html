@@ -5,47 +5,100 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SafeWorkforce Business Development Plan</title>
 <meta name="description" content="Calvin Leo Anchan's 90-day plan for the SafeWorkforce Business Development Executive role.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Mrs+Saint+Delafield&display=swap">
 <style>
-/* safeworkforce.com look: Instrument Sans, navy #002a42, ice #f5fbff, blue #215bea pills, hi-vis #ffd23f accent. One screen. */
-:root{--navy:#002a42;--ice:#f5fbff;--blue:#215bea;--hv:#ffd23f;--muted:#4f6676;--line:#d6e0e8}
+/* safeworkforce.com look: Instrument Sans, navy #002a42, ice #f5fbff, blue #215bea pills, hi-vis #ffd23f accent. About 1.5 screens. */
+:root{--navy:#002a42;--ice:#f5fbff;--blue:#215bea;--hv:#ffd23f;--green:#1f9d6b;--muted:#4f6676;--line:#d6e0e8}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ice);color:var(--navy);font:17px/1.5 "Instrument Sans",system-ui,sans-serif}
-.wrap{max-width:900px;margin:0 auto;padding:24px 16px;display:flex;flex-direction:column;gap:20px}
-.hero{background:var(--navy);color:var(--ice);border-radius:20px;padding:clamp(24px,5vw,44px);display:flex;flex-direction:column;gap:12px}
-.label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--hv)}
-h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1.1;font-weight:600}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:28px}
+.hero{background:radial-gradient(120% 140% at 100% 0%,#0b4a6e 0%,#002a42 55%);color:var(--ice);border-radius:20px;padding:clamp(24px,5vw,48px);display:flex;flex-direction:column;gap:12px}
+.label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.hero .label{color:var(--hv)}
+h1{margin:0;font-size:clamp(32px,5vw,50px);line-height:1.1;font-weight:600}
 h1 em{font-style:normal;color:var(--hv)}
-.proof{margin:0;font-size:19px;color:#dbe9f3}
-.proof b{color:#fff}
+.hero p{margin:0;font-size:19px;color:#dbe9f3;max-width:56ch}
+h2{margin:0 0 12px;font-size:26px;font-weight:600}
+h2 em{font-style:normal;color:var(--blue)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:40px;line-height:1}
+.stat span{font-size:14px;color:var(--muted)}
 .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media(max-width:700px){.months{grid-template-columns:1fr}}
-.m{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:18px}
-.m span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
-.m b{display:block;font-size:20px;margin:2px 0 4px}
-.m p{margin:0;color:var(--muted);font-size:15px}
-.foot{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.foot a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:20px;text-decoration:none;font-weight:600;font-size:15px}
-.foot .p{background:var(--blue);color:#fff}
-.foot .g{border:1.5px solid var(--navy);color:var(--navy)}
+@media(max-width:760px){.months{grid-template-columns:1fr}}
+.m{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.m b{font-size:20px}
+.m ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:flex;flex-direction:column;gap:4px}
+.goal{margin-top:auto;background:#e9eef4;border-radius:10px;padding:8px 12px;font-size:14px}
+.goal strong{color:var(--navy)}
+.call{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.call p{margin:0}
+.call .who{font-size:13px;font-weight:700;color:var(--muted)}
+.call .line{font-size:19px;font-weight:500}
+.call .line span{display:inline-block;min-width:68px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--blue)}
+.gap{background:var(--navy);color:#dbe9f3;border-radius:14px;padding:16px 20px;margin:0}
+.gap b{color:var(--hv)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btns a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:20px;text-decoration:none;font-weight:600;font-size:15px}
+.btns .p{background:var(--blue);color:#fff}
+.btns .g{border:1.5px solid var(--navy);color:var(--navy)}
+.sign{font-family:"Mrs Saint Delafield",cursive;font-size:60px;line-height:1;transform:rotate(-4deg)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
     <span class="label">90-day plan · Business Development Executive · Remote, UK</span>
-    <h1>Calvin Leo Anchan. <em>Hunter for SafeWorkforce.</em></h1>
-    <p class="proof">I sold my own product to small business owners: <b>10 clients from 170, in two months</b>, every call and close my own.</p>
+    <h1>Risk assessed. <em>Here's my first 90 days.</em></h1>
+    <p>How I'd find SMEs that need Health &amp; Safety and HR support, open the conversation, and close them on value.</p>
   </header>
-  <div class="months">
-    <div class="m" style="--c:var(--blue)"><span>Days 1–30</span><b>Learn</b><p>Sales Academy, the product and SSIP/RAMS basics. First live calls.</p></div>
-    <div class="m" style="--c:var(--hv)"><span>Days 31–60</span><b>Build</b><p>Calls every day, inbound worked same day. First deals closed.</p></div>
-    <div class="m" style="--c:#1f9d6b"><span>Days 61–90</span><b>Own the number</b><p>On target, accurate forecast, cross-sell SafeHR.</p></div>
-  </div>
+
+  <section>
+    <h2>What I bring <em>on day one</em></h2>
+    <div class="stats">
+      <div class="stat"><b>170</b><span>small businesses contacted for my own product</span></div>
+      <div class="stat"><b>37</b><span>replies</span></div>
+      <div class="stat"><b>10</b><span>paying clients in two months, every close my own</span></div>
+      <div class="stat"><b>5</b><span>B2B deals closed in two months at Trescon Global</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The three <em>months</em></h2>
+    <div class="months">
+      <div class="m" style="--c:var(--blue)"><span class="label">Days 1–30</span><b>Learn</b>
+        <ul><li>Sales Academy and every service, explained in one sentence each.</li><li>SSIP, RAMS and accident reporting basics.</li><li>Live calls once my pitch is signed off.</li></ul>
+        <div class="goal"><strong>Day 30:</strong> first opportunities in the CRM</div></div>
+      <div class="m" style="--c:var(--hv)"><span class="label">Days 31–60</span><b>Build the pipeline</b>
+        <ul><li>Call blocks every day, backed by email and LinkedIn.</li><li>Inbound leads worked the same day.</li><li>Discovery: the risk, the cost, who signs, by when.</li></ul>
+        <div class="goal"><strong>Day 60:</strong> first deals closed</div></div>
+      <div class="m" style="--c:var(--green)"><span class="label">Days 61–90</span><b>Own the number</b>
+        <ul><li>A weekly forecast I can stand behind.</li><li>Longer agreements where they save the customer money.</li><li>Cross-sell on every account, including SafeHR.</li></ul>
+        <div class="goal"><strong>Day 90:</strong> at or above ramp target</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>My first <em>call</em></h2>
+    <div class="call">
+      <p class="who">To the owner of a small electrical contractor</p>
+      <p class="line"><span>Open</span>"Quick one: when a new client asks for your RAMS or accreditation, who pulls it together?"</p>
+      <p class="line"><span>Dig</span>"Have you lost or delayed any work because of it?"</p>
+      <p class="line"><span>Value</span>"What would losing that contract cost, compared with getting this sorted once?"</p>
+    </div>
+  </section>
+
+  <p class="gap"><b>Being straight:</b> I haven't sold HR or Health &amp; Safety before. My buyers have been the same busy SME owners, so month one is for learning the product and the rules.</p>
+
   <div class="foot">
-    <a class="p" href="mailto:calvinleo663@gmail.com">calvinleo663@gmail.com</a>
-    <a class="g" href="tel:07438654126">07438 654126</a>
-    <a class="g" href="https://calvinportfoli0.netlify.app/">Portfolio</a>
+    <div class="btns">
+      <a class="p" href="mailto:calvinleo663@gmail.com">calvinleo663@gmail.com</a>
+      <a class="g" href="tel:07438654126">07438 654126</a>
+      <a class="g" href="https://calvinportfoli0.netlify.app/">Portfolio</a>
+    </div>
+    <span class="sign">Calvin Leo</span>
   </div>
 </div>
 </body>
