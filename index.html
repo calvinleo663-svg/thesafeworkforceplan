@@ -4,255 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SafeWorkforce Business Development Plan</title>
-<meta name="description" content="Calvin Leo Anchan's plan for his first 90 days as a Business Development Executive at SafeWorkforce, remote UK.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mrs+Saint+Delafield&display=swap">
+<meta name="description" content="Calvin Leo Anchan's 90-day plan for the SafeWorkforce Business Development Executive role.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap">
 <style>
-/* VOICE: a straight first call to a busy SME owner: plain, quick, about what it costs them.
-   IDEA: the 90 days as a risk assessment: hazards, controls, a permit to work, reviews at Day 30/60/90.
-   COLOUR and TYPE: safeworkforce.com look: Instrument Sans throughout, navy #002a42 hero and ink, ice #f5fbff page,
-   blue #215bea pill buttons (20px radius), link blue #2a4eef, grey #e9eef4. Hi-vis yellow #ffd23f used sparingly for the risk accents.
-   LAYOUT: one column to 1040px. */
-:root{color-scheme:light;--bg:#f5fbff;--card:#ffffff;--card2:#e9eef4;--ink:#002a42;--deep:#002a42;--muted:#4f6676;--line:#d6e0e8;--blue:#215bea;--link:#2a4eef;--hv:#ffd23f;--green:#1f9d6b;--amber:#f2a33a;--red:#e0523f;
-  --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
-.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:72px;padding:24px max(16px,env(safe-area-inset-right,0px)) 72px max(16px,env(safe-area-inset-left,0px))}
-h1,h2,h3{font-weight:600;margin:0;text-wrap:balance;line-height:1.12;color:var(--deep)}
-h1{font-size:clamp(38px,6vw,56px);color:#f5fbff}
-h2{font-size:clamp(28px,4vw,40px)}
-h3{font-size:23px}
-em{font-style:normal;color:var(--blue)}
-h1 em{color:var(--hv)}
-p{margin:0;max-width:66ch}
-.muted{color:var(--muted)}
-.label{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
-section{display:flex;flex-direction:column;gap:18px}
-.card{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--line)}
-
-.hero{border-radius:20px;padding:clamp(28px,5vw,60px);background:radial-gradient(120% 140% at 100% 0%,#0b4a6e 0%,#002a42 55%);color:#f5fbff;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
-.hero .label{color:var(--hv)}
-.hero .lead{font-size:20px;max-width:58ch;color:#dbe9f3}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.cta{display:inline-flex;align-items:center;gap:8px;min-height:44px;background:var(--blue);color:#f5fbff;border-radius:20px;padding:10px 22px;font-weight:600;font-size:16px;text-decoration:none}
-.ghost{display:inline-flex;align-items:center;gap:8px;min-height:44px;border:1.5px solid currentColor;color:inherit;border-radius:20px;padding:10px 20px;font-weight:600;font-size:16px;text-decoration:none}
-.by{font-size:14px;color:#a9c3d4}
-
-/* permit to work */
-.track{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:24px;align-items:start}
-@media(max-width:800px){.track{grid-template-columns:minmax(0,1fr)}}
-.limit{display:flex;flex-direction:column;gap:8px}
-.permit{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
-.permit .ptop{background:repeating-linear-gradient(135deg,var(--hv) 0 14px,#002a42 14px 28px);height:10px}
-.permit .phead{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-size:14px;border-bottom:1px solid var(--line)}
-.permit .phead b{font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.badge{font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;background:var(--hv);color:var(--deep)}
-.permit .pbody{padding:18px;display:flex;gap:14px;align-items:center;border-bottom:2px dashed var(--line)}
-.avatar{width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
-.permit dl{margin:0;padding:16px 18px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px}
-.permit dt{color:var(--muted)}.permit dd{margin:0;font-weight:600}
-.limit .meter{height:12px;border-radius:999px;background:var(--line);overflow:hidden}
-.limit .meter i{display:block;height:100%;background:var(--blue);border-radius:999px;transition:width .3s ease}
-.limit .meta{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.side{display:flex;flex-direction:column;gap:16px}
-.wk{font-weight:600;font-size:40px;line-height:1;color:var(--deep)}
-input[type=range]{width:100%;accent-color:var(--blue);height:28px}
-.now{background:var(--card2);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
-.bars{display:flex;flex-direction:column;gap:6px;font-size:14px}
-.bar{display:grid;grid-template-columns:170px minmax(0,1fr) 40px;gap:10px;align-items:center}
-.bar i{display:block;height:10px;border-radius:9px;background:var(--c);transition:width .3s ease}
-.bar b{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
-.pills{display:flex;gap:8px;flex-wrap:wrap}
-.pill{min-height:44px;border:1.5px solid var(--deep);background:transparent;color:var(--deep);border-radius:20px;padding:10px 16px;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
-.pill[aria-pressed=true]{background:var(--deep);color:#f5fbff}
-.pill:focus-visible,input:focus-visible,.cta:focus-visible,.ghost:focus-visible,.copy:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.stat{background:var(--card);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-top:5px solid var(--blue)}
-.stat b{font-weight:700;font-size:clamp(42px,6vw,54px);line-height:1;color:var(--deep)}
-.stat span{font-size:14px;color:var(--muted)}
-
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.grid4 .card{display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--c)}
-.grid4 b{font-size:19px;color:var(--deep)}
-.src{font-size:13px;color:var(--muted)}
-
-/* risk matrix */
-.reg{display:flex;flex-direction:column;gap:10px}
-.hz{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 120px;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
-@media(max-width:700px){.hz{grid-template-columns:minmax(0,1fr)}}
-.hz b{display:block;color:var(--deep);font-size:17px}
-.hz .rr{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)}
-.rag{display:inline-block;border-radius:20px;padding:3px 12px;font-weight:700;font-size:13px;color:#fff;background:var(--c);width:max-content}
-
-.call{display:flex;flex-direction:column;gap:16px}
-.callhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.tag{font-size:13px;font-weight:700;border-radius:20px;padding:4px 12px;background:var(--hv);color:var(--deep)}
-.secs{font-size:16px;color:var(--muted);font-variant-numeric:tabular-nums}
-.secs b{color:var(--ink)}
-.opener{font-size:24px;line-height:1.4;color:var(--deep);font-weight:500}
-.qs{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
-.qual{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.qual label{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border-radius:12px;padding:12px;cursor:pointer;font-size:14px;color:var(--muted)}
-.qual label b{display:block;font-size:16px;color:var(--deep)}
-.qual input{margin-top:4px;width:18px;height:18px;accent-color:var(--blue)}
-.verdict{font-size:15px;font-weight:600;padding:12px 16px;border-radius:12px;background:var(--card2)}
-.verdict.go{background:var(--deep);color:#f5fbff}
-
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}
-.flow .card{display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--c)}
-.flow b{font-size:19px;color:var(--deep)}
-.flow .ch{font-size:13px;color:var(--muted)}
-.flow q{font-size:17px;font-weight:500;quotes:"“" "”"}
-
-.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
-.phase{display:flex;flex-direction:column;gap:12px}
-.phase .dot{width:14px;height:14px;border-radius:50%;background:var(--c)}
-.phase ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px}
-.check{margin-top:auto;font-size:14px;background:var(--card2);border-radius:12px;padding:10px 12px;color:var(--muted)}
-.check b{display:block;color:var(--deep)}
-
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--muted);font-weight:700}
-td:last-child{color:var(--muted)}
-
-.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.why .card{display:flex;flex-direction:column;gap:6px}
-.why b{font-size:19px;color:var(--deep)}
-.honest{background:var(--deep);color:#dbe9f3;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.honest .label{color:var(--hv)}
-
-footer{display:flex;flex-direction:column;gap:20px}
-.copy{display:inline-flex;gap:8px;align-items:center;min-height:44px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:20px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer}
-.copy small{font-size:13px;color:var(--muted)}
-.sign{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
-.sign .name{font-family:"Mrs Saint Delafield","Snell Roundhand","Brush Script MT",cursive;font-size:clamp(56px,12vw,86px);line-height:1;transform:rotate(-4deg);color:var(--deep)}
-.sign .role{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:6px}
-a{color:var(--link)}
-.hero a.ghost{color:#f5fbff}
-@media(max-width:600px){.why{grid-template-columns:1fr}.bar{grid-template-columns:125px minmax(0,1fr) 36px}table{font-size:13px}
- .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}}
-@media(prefers-reduced-motion:reduce){.bar i,.limit .meter i{transition:none}}
+/* safeworkforce.com look: Instrument Sans, navy #002a42, ice #f5fbff, blue #215bea pills, hi-vis #ffd23f accent. One screen. */
+:root{--navy:#002a42;--ice:#f5fbff;--blue:#215bea;--hv:#ffd23f;--muted:#4f6676;--line:#d6e0e8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ice);color:var(--navy);font:17px/1.5 "Instrument Sans",system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px;display:flex;flex-direction:column;gap:20px}
+.hero{background:var(--navy);color:var(--ice);border-radius:20px;padding:clamp(24px,5vw,44px);display:flex;flex-direction:column;gap:12px}
+.label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--hv)}
+h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1.1;font-weight:600}
+h1 em{font-style:normal;color:var(--hv)}
+.proof{margin:0;font-size:19px;color:#dbe9f3}
+.proof b{color:#fff}
+.months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.months{grid-template-columns:1fr}}
+.m{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:18px}
+.m span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.m b{display:block;font-size:20px;margin:2px 0 4px}
+.m p{margin:0;color:var(--muted);font-size:15px}
+.foot{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.foot a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:20px;text-decoration:none;font-weight:600;font-size:15px}
+.foot .p{background:var(--blue);color:#fff}
+.foot .g{border:1.5px solid var(--navy);color:var(--navy)}
 </style>
 </head>
 <body>
 <div class="wrap">
-
-<header class="hero">
-  <span class="label">90-day plan · Business Development Executive · Remote, UK</span>
-  <h1>Risk assessed. <em>Here's my first 90 days.</em></h1>
-  <p class="lead">How I'd find SMEs that need Health &amp; Safety support, open the conversation, and close them on value.</p>
-  <div class="row"><a class="cta" href="#call">Hear my first call →</a></div>
-  <p class="by">Calvin Leo Anchan · December 2026</p>
-</header>
-
-<section>
-  <h2>What I bring <em>on day one</em></h2>
-  <div class="stats">
-    <div class="stat"><b>170</b><span>small businesses I contacted by phone, email, LinkedIn and walk-ins to sell my own product</span></div>
-    <div class="stat"><b>37</b><span>replies</span></div>
-    <div class="stat"><b>10</b><span>paying clients in two months, every call, demo, objection and close my own</span></div>
-    <div class="stat"><b>5</b><span>B2B deals closed in two months at Trescon Global, cold call to signature</span></div>
+  <header class="hero">
+    <span class="label">90-day plan · Business Development Executive · Remote, UK</span>
+    <h1>Calvin Leo Anchan. <em>Hunter for SafeWorkforce.</em></h1>
+    <p class="proof">I sold my own product to small business owners: <b>10 clients from 170, in two months</b>, every call and close my own.</p>
+  </header>
+  <div class="months">
+    <div class="m" style="--c:var(--blue)"><span>Days 1–30</span><b>Learn</b><p>Sales Academy, the product and SSIP/RAMS basics. First live calls.</p></div>
+    <div class="m" style="--c:var(--hv)"><span>Days 31–60</span><b>Build</b><p>Calls every day, inbound worked same day. First deals closed.</p></div>
+    <div class="m" style="--c:#1f9d6b"><span>Days 61–90</span><b>Own the number</b><p>On target, accurate forecast, cross-sell SafeHR.</p></div>
   </div>
-</section>
-
-<section id="call">
-  <h2>My first <em>call</em></h2>
-  <p class="muted">Pick who picks up, then tick what you hear.</p>
-  <div class="card call">
-    <div class="pills" id="personas"></div>
-    <div class="callhead"><span class="tag" id="tag"></span><span class="secs">Opener: <b id="secs"></b></span></div>
-    <p class="opener" id="opener"></p>
-    <ol class="qs" id="qs"></ol>
-    <div class="qual" id="qual"></div>
-    <div class="verdict" id="verdict" aria-live="polite"></div>
+  <div class="foot">
+    <a class="p" href="mailto:calvinleo663@gmail.com">calvinleo663@gmail.com</a>
+    <a class="g" href="tel:07438654126">07438 654126</a>
+    <a class="g" href="https://calvinportfoli0.netlify.app/">Portfolio</a>
   </div>
-</section>
-
-<section>
-  <h2>The three <em>months</em></h2>
-  <div class="phases">
-    <div class="card phase" style="--c:var(--blue)">
-      <span class="dot"></span><span class="label">Month 1</span><h3>Induction</h3>
-      <ul>
-        <li>Sales Academy, and every service learned well enough to explain in one sentence.</li>
-        <li>The basics owners worry about: SSIP, RAMS, risk assessments, accident reporting.</li>
-        <li>Best-call reviews, then live calls once my pitch is signed off.</li>
-      </ul>
-      <div class="check"><b>Day 30 review</b>Pitch signed off, pipeline started, first opportunities in the CRM with next steps.</div>
-    </div>
-    <div class="card phase" style="--c:var(--hv)">
-      <span class="dot"></span><span class="label">Month 2</span><h3>Build the pipeline</h3>
-      <ul>
-        <li>Call blocks every day, backed by email and LinkedIn.</li>
-        <li>Inbound leads worked the same day.</li>
-        <li>Discovery on every call: the risk, the cost, who signs, by when.</li>
-      </ul>
-      <div class="check"><b>Day 60 review</b>On activity target, a healthy pipeline, and first deals closed.</div>
-    </div>
-    <div class="card phase" style="--c:var(--green)">
-      <span class="dot"></span><span class="label">Month 3</span><h3>Own the number</h3>
-      <ul>
-        <li>Weekly forecast I can stand behind.</li>
-        <li>Longer-term agreements where they save the customer money.</li>
-        <li>Cross-sell on every account, including SafeHR.</li>
-      </ul>
-      <div class="check"><b>Day 90 review</b>At or above ramp target, with a forecast my Team Leader can trust.</div>
-    </div>
-  </div>
-</section>
-
-<div class="honest">
-  <span class="label">Being straight with you</span>
-  <p>I haven't sold HR or Health &amp; Safety before. My buyers have been the same busy SME owners, so month one is for learning the product and the rules.</p>
 </div>
-
-<footer>
-    <div class="row">
-    <button class="copy" type="button" data-copy="calvinleo663@gmail.com">calvinleo663@gmail.com <small>copy</small></button>
-    <button class="copy" type="button" data-copy="07438 654126">07438 654126 <small>copy</small></button>
-    <a class="ghost" href="https://calvinportfoli0.netlify.app/">Portfolio</a>
-  </div>
-  <div class="sign"><span class="name">Calvin Leo</span><span class="role">Calvin Leo Anchan · Business Development Executive candidate, SafeWorkforce</span></div>
-</footer>
-
-</div>
-<script>
-{
-const P={
- 'Electrical contractor':{t:'Trades',o:'"Hi, it\'s Calvin from SafeWorkforce. Quick one: when a new client asks for your RAMS or accreditation, who pulls it together?"',
-  q:['How long does the paperwork take you on a typical job?','Have you lost or delayed any work because of it?','If you sorted it properly, who else would want a say?']},
- 'Cleaning company MD':{t:'Facilities',o:'"Hi, it\'s Calvin from SafeWorkforce. One question: when a client audits your Health and Safety, how ready do you feel?"',
-  q:['How many sites are your teams working on right now?','Who keeps your risk assessments and training records up to date?','Do you have a client review or contract renewal coming up?']},
- '"We do it ourselves"':{t:'Objection',o:'"Makes sense, lots of owners do. Out of interest, how many hours a month does it take, and who checks it\'s right?"',
-  q:['What happens if a client or inspector finds a gap?','What\'s an hour of your time worth on the tools?','Would a quick look at what we\'d take off your plate be worth it?']},
- '"It\'s too expensive"':{t:'Objection',o:'"Fair question. Can I ask what one lost contract, or one claim, would cost you against that?"',
-  q:['What are you paying now, in money and in time?','What would make it a clear yes?','Would spreading it across a longer agreement help?']}};
-const Q=[{k:'n',t:'Real risk',d:'Paperwork gaps, lost tenders, an accident, no one in-house'},{k:'s',t:'Good fit',d:'UK SME in a sector we serve, the right size'},{k:'t',t:'Trigger',d:'Tender, SSIP deadline, new hires, audit, renewal'},{k:'a',t:'Decision-maker',d:'Talking to the owner or MD, or I know who signs'}];
-let who=Object.keys(P)[0];const ticked=new Set();
-const pe=document.getElementById('personas'),qe=document.getElementById('qual');
-pe.innerHTML=Object.keys(P).map((k,i)=>`<button class="pill" type="button" data-p="${i}">${k}</button>`).join('');
-pe.querySelectorAll('.pill').forEach(b=>b.addEventListener('click',()=>{who=Object.keys(P)[+b.dataset.p];ticked.clear();call()}));
-qe.innerHTML=Q.map(x=>`<label><input type="checkbox" data-k="${x.k}"><span><b>${x.t}</b>${x.d}</span></label>`).join('');
-qe.querySelectorAll('input').forEach(i=>i.addEventListener('change',()=>{i.checked?ticked.add(i.dataset.k):ticked.delete(i.dataset.k);verdict()}));
-function verdict(){const v=document.getElementById('verdict'),n=ticked.size;v.className='verdict'+(n===4?' go':'');
- v.textContent=n===0?'Tick what you hear on the call.':
- !ticked.has('n')?'No real risk yet. Ask the next question. If there isn\'t one, thank them, log it in the CRM and set a call-back date.':
- n===4?'Risk, fit, trigger and the person who signs. Book the next step today and work it to a close.':
- n===3?'Close. Find the missing piece first, or speak to the next person at the business to get it.':
- 'There\'s a risk, but not enough yet. Log it with a reason and a call-back date tied to their trigger.'}
-function call(){pe.querySelectorAll('.pill').forEach(b=>b.setAttribute('aria-pressed',Object.keys(P)[+b.dataset.p]===who));
- const o=P[who].o,words=o.split(/\s+/).length;
- document.getElementById('tag').textContent=P[who].t;document.getElementById('opener').textContent=o;
- document.getElementById('secs').textContent='about '+Math.round(words/2.6)+' seconds';
- document.getElementById('qs').innerHTML=P[who].q.map(q=>`<li>${q}</li>`).join('');
- qe.querySelectorAll('input').forEach(i=>i.checked=ticked.has(i.dataset.k));verdict()}
-call();
-document.querySelectorAll('.stack td:not([data-l])').forEach(c=>{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent});
-document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const sm=b.querySelector('small');
- try{await navigator.clipboard.writeText(b.dataset.copy);sm.textContent='copied'}catch(e){sm.textContent='select to copy'}setTimeout(()=>sm.textContent='copy',1500)}));
-}
-</script>
 </body>
 </html>
